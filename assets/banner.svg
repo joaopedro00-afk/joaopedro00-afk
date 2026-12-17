@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="João Pedro - Back-end, Java, Spring Boot e Design">
+<style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif;text-anchor:middle;fill:#fff}.w{animation:w 9s linear infinite}.v{animation:w 14s linear infinite reverse}@keyframes w{to{transform:translateX(-900px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0f2027"/><stop offset=".5" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient><clipPath id="c"><rect width="900" height="220" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="900" height="220" fill="url(#g)"/>
+<path class="w" fill="#2f81f7" opacity=".25" d="M0 180q225-40 450 0t450 0t450 0t450 0V220H0z"/>
+<path class="v" fill="#79c0ff" opacity=".18" d="M0 192q225 35 450 0t450 0t450 0t450 0V220H0z"/>
+<text x="450" y="100" font-size="56" font-weight="700">João Pedro</text>
+<text x="450" y="142" font-size="20" fill-opacity=".85">Back-end • Java &amp; Spring Boot • Design</text>
+</g>
+</svg>
