@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="290" viewBox="0 0 640 290" role="img" aria-label="Terminal animado de João Pedro">
+<style>text{font:15px Consolas,Menlo,monospace}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}#m0{animation:k0 14s steps(8) infinite}@keyframes k0{0%,2.14%{width:0}8.57%,96%{width:600px}100%{width:0}}#m1{animation:k1 14s steps(37) infinite}@keyframes k1{0%,10.71%{width:0}17.14%,96%{width:600px}100%{width:0}}#m2{animation:k2 14s steps(15) infinite}@keyframes k2{0%,19.29%{width:0}25.71%,96%{width:600px}100%{width:0}}#m3{animation:k3 14s steps(40) infinite}@keyframes k3{0%,27.86%{width:0}34.29%,96%{width:600px}100%{width:0}}#m4{animation:k4 14s steps(29) infinite}@keyframes k4{0%,36.43%{width:0}42.86%,96%{width:600px}100%{width:0}}#m5{animation:k5 14s steps(20) infinite}@keyframes k5{0%,45.00%{width:0}51.43%,96%{width:600px}100%{width:0}}#m6{animation:k6 14s steps(16) infinite}@keyframes k6{0%,53.57%{width:0}60.00%,96%{width:600px}100%{width:0}}#m7{animation:k7 14s steps(30) infinite}@keyframes k7{0%,62.14%{width:0}68.57%,96%{width:600px}100%{width:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="640" height="290" rx="12" fill="#0d1117" stroke="#30363d"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/><circle cx="42" cy="20" r="6" fill="#ffbd2e"/><circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<clipPath id="p0"><rect id="m0" x="22" y="44" height="22" width="600"/></clipPath><text x="22" y="60" fill="#7ee787" clip-path="url(#p0)">$ whoami</text>
+<clipPath id="p1"><rect id="m1" x="22" y="71" height="22" width="600"/></clipPath><text x="22" y="87" fill="#c9d1d9" clip-path="url(#p1)">João Pedro · dev back-end em formação</text>
+<clipPath id="p2"><rect id="m2" x="22" y="98" height="22" width="600"/></clipPath><text x="22" y="114" fill="#7ee787" clip-path="url(#p2)">$ cat stack.txt</text>
+<clipPath id="p3"><rect id="m3" x="22" y="125" height="22" width="600"/></clipPath><text x="22" y="141" fill="#c9d1d9" clip-path="url(#p3)">Java · Spring Boot · PostgreSQL · Docker</text>
+<clipPath id="p4"><rect id="m4" x="22" y="152" height="22" width="600"/></clipPath><text x="22" y="168" fill="#7ee787" clip-path="url(#p4)">$ ./projeto-destaque --status</text>
+<clipPath id="p5"><rect id="m5" x="22" y="179" height="22" width="600"/></clipPath><text x="22" y="195" fill="#79c0ff" clip-path="url(#p5)">Rota Vital: online ✔</text>
+<clipPath id="p6"><rect id="m6" x="22" y="206" height="22" width="600"/></clipPath><text x="22" y="222" fill="#7ee787" clip-path="url(#p6)">$ echo $OBJETIVO</text>
+<clipPath id="p7"><rect id="m7" x="22" y="233" height="22" width="600"/></clipPath><text x="22" y="249" fill="#ffa657" clip-path="url(#p7)">primeira oportunidade como dev</text>
+<rect class="c" x="22" y="265" width="9" height="16" fill="#c9d1d9"/>
+</svg>
