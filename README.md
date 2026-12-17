@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Jo%C3%A3o%20Pedro&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Back-end%20%E2%80%A2%20Java%20%26%20Spring%20Boot%20%E2%80%A2%20Design&descAlignY=60&descSize=18&animation=twinkling" alt="João Pedro — Back-end, Java e Spring Boot, Design" width="100%" />
+<img src="./assets/banner.svg" alt="João Pedro: back-end, Java, Spring Boot e design" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Desenvolvedor+back-end+em+forma%C3%A7%C3%A3o;L%C3%B3gica+de+programador%2C+olhar+de+designer;Em+busca+da+primeira+oportunidade+como+dev" alt="Desenvolvedor back-end em formação" />
 
